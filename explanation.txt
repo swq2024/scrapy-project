@@ -1,0 +1,10 @@
+scripts: {
+    "scrapy crawl qiushidabaike" 执行爬虫文件 qiushidabaike 代表爬虫名称name
+    "scrapy crawl qiushidabaike -o qiushidabaike.json" 执行爬虫文件并把生成结果输出到指定文件中
+}
+
+spiders 目录: 用来存放我们写爬虫文件的地方
+items.py: 用来定义我们要存储数据的字段
+middlewares.py: 中间件，在这里面可以做一些在爬虫过程中想干的事情，比如爬虫在响应的时候你可以做一些操作
+pipelines.py: 用来定义一些存储信息的文件，比如我们要连接 MySQL或者 MongoDB 就可以在这里定义
+settings.py: 用来定义我们的各种配置，比如配置请求头信息等
